@@ -1,0 +1,102 @@
+/* ICONICS: hero, o nas, detale drzwi, bezpieczeństwo, opinie i kontakt */
+
+/* ---------- hero ---------- */
+.top .brand{opacity:1;pointer-events:auto}
+.top.solid.night{background:rgba(35,36,34,.9);color:var(--white)}.top.solid.night .brand img{filter:none}
+.hero:after{background:linear-gradient(180deg,rgba(20,14,9,.6),transparent 24%),radial-gradient(ellipse 72% 88% at 6% 100%,rgba(17,11,6,.84),transparent),linear-gradient(0deg,rgba(17,11,6,.42),transparent 40%)}
+.hero__copy{position:absolute;z-index:3;left:var(--g);bottom:clamp(30px,6svh,64px);width:min(860px,64vw);color:var(--white)}
+.hero h1{font:800 clamp(38px,5.2vw,92px)/.98 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:-.025em;margin-bottom:22px}
+.hero__copy p{font-size:clamp(17px,1.35vw,22px);line-height:1.45;max-width:40ch;margin-bottom:28px}
+.hero__copy div{display:flex;gap:10px;flex-wrap:wrap}
+.hero__copy .cta{padding:14px 24px;font-size:16px}
+.cta--line{background:#ffffff26;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}.cta--line:hover{background:#ffffff45}
+
+/* ---------- o nas ---------- */
+.intro .display{font-size:clamp(44px,6.4vw,112px)}
+.intro__text p,.intro__text p:first-child{font-size:clamp(17px,1.3vw,22px);line-height:1.5;letter-spacing:0;max-width:44ch}
+.intro__text p:last-child{margin-bottom:0}
+.stack__in{width:min(100%,calc(78svh*.8))}
+.stack{justify-items:end}
+.stack img{transform:none}
+
+/* ---------- strzałki w podglądzie zdjęcia ---------- */
+dialog div button{display:grid;place-items:center;width:58px;height:58px;padding:0}
+dialog div svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.work{padding-bottom:clamp(50px,5vw,90px)}
+
+/* ---------- drzwi: grube skrzydła, zdjęcia przesuwają się w środku, napisy rozjeżdżają się na boki ---------- */
+.doors .half{transform-style:preserve-3d;backface-visibility:visible}
+.doors .half:last-child{transform:translateZ(var(--push,0px)) rotateY(calc(var(--open2,0deg)*-1))}
+.doors .half:before{display:none}
+.doors .half>img,.doors .half:hover>img{object-position:calc(50% + var(--side)*var(--slide,0)*38%) 50%;transition:none}
+.half:first-of-type{--side:1}.half:last-child{--side:-1}
+.doors .half__cap{opacity:calc(1 - var(--cap,0));transform:translate3d(calc(var(--side)*var(--cap,0)*-9vw),0,1px)}
+.edge{position:absolute;top:0;bottom:0;width:44px;background:linear-gradient(90deg,#33261d,#7d6047)}
+.half:first-of-type .edge{left:100%;transform-origin:0 50%;transform:rotateY(90deg)}
+.half:last-child .edge{right:100%;transform-origin:100% 50%;transform:rotateY(-90deg)}
+.offer:after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background:#1c120b;opacity:calc(var(--dark,0)*.5)}
+
+/* ---------- miejsca na zdjęcia ---------- */
+.slot{position:relative;overflow:hidden;border-radius:18px;background:var(--tone,#e6ddcf);color:#6f6353}
+.slot>span{position:absolute;inset:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:inherit;font-size:clamp(15px,1.15vw,19px)}
+.slot svg{width:46px;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.slot img{position:absolute;inset:0}
+.stack__in .slot{position:absolute;inset:0;box-shadow:0 40px 70px -34px #23140c66}
+
+/* ---------- bezpieczeństwo ---------- */
+.safe{padding:clamp(80px,9vw,150px) var(--g) clamp(90px,10vw,170px)}
+.safe__head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:clamp(32px,4vw,60px)}
+.safe__head p{max-width:34ch}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.panel{min-height:clamp(230px,33svh,310px);border-radius:14px;background:#ebe3d5;padding:clamp(20px,2vw,34px);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.panel svg{width:52px;color:var(--red)}
+.panel h3{font-size:clamp(17px,1.5vw,25px);line-height:1.05;margin-bottom:9px}
+.panel p{line-height:1.45;max-width:34ch}
+
+/* ---------- opinie i jasny kontakt ---------- */
+.reviews{height:440svh}
+.stage article:nth-of-type(5){background:var(--sky);color:var(--black)}
+.stage article:nth-of-type(6){background:var(--red)}
+.stage article:nth-of-type(7){background:var(--white);color:var(--black)}
+.stage article:nth-of-type(8){background:#494640}
+.contact{position:relative;z-index:2;margin-top:-44px;border-radius:44px 44px 0 0}
+
+/* ---------- kontakt: teksty obok formularza ---------- */
+.contact{align-items:stretch}
+.invite{display:flex;flex-direction:column}
+.contact .invite .display{font-size:clamp(34px,4.1vw,72px);margin-bottom:clamp(22px,2.2vw,36px)}
+.invite p{font-size:clamp(17px,1.35vw,22px);line-height:1.5;max-width:36ch;margin-bottom:48px}
+.reach{margin-top:auto}
+.contact .reach>*{display:grid;grid-template-columns:110px 1fr;align-items:baseline;width:100%;padding:clamp(16px,1.5vw,24px) 0;border-top:1px solid #d6ccbc;color:var(--black);line-height:1.35;letter-spacing:0;font-size:clamp(18px,1.55vw,26px)}
+.reach>*:last-child{border-bottom:1px solid #d6ccbc}
+.reach span{font-size:15px;color:#6f6353}
+.reach strong{font-weight:500;letter-spacing:-.02em;transition:color .3s,transform .5s var(--ease)}
+.reach a:hover strong{color:var(--red);transform:translateX(8px)}
+
+/* ---------- Facebook obraca się jak Instagram ---------- */
+.networks .flip{perspective:900px}
+.networks .flip:hover{color:var(--red)}.networks .flip{transition:color .35s}
+
+@media(max-width:850px){
+.hero__copy{right:var(--g);width:auto;bottom:max(28px,env(safe-area-inset-bottom))}
+.hero h1{font-size:9.6vw;margin-bottom:14px}.hero__copy p{margin-bottom:20px}
+.hero__copy .cta{padding:12px 17px;font-size:15px}
+.hero:after{background:linear-gradient(180deg,rgba(20,14,9,.6),transparent 24%,transparent 40%,rgba(17,11,6,.84))}
+.intro .display{font-size:13vw}
+.intro>div:first-child{gap:30px}
+.stack{min-height:0;justify-items:center}.stack__in{width:100%}
+.edge{width:22px}
+.doors .half__cap{padding-bottom:0}
+.safe .display{font-size:7.6vw}
+.safe__head{display:block}.safe__head p{margin-top:14px}
+.panels{grid-template-columns:1fr 1fr;gap:8px}
+.panel{min-height:205px;padding:16px}.panel svg{width:36px}.panel h3{font-size:12.5px;overflow-wrap:anywhere}.panel p{font-size:14.5px;line-height:1.35}
+.reviews{height:560svh}
+.contact .invite .display{font-size:9.6vw}.invite p{margin-bottom:30px}
+.contact .reach>*{grid-template-columns:82px 1fr;font-size:17.5px;padding:15px 0}
+.contact{margin-top:-28px;border-radius:28px 28px 0 0}
+}
+@media(prefers-reduced-motion:reduce),(max-height:520px){
+.reviews{height:auto}
+}
+@media(prefers-reduced-motion:reduce){.stack__in{--rx:0deg;--ry:0deg}}
